@@ -1,0 +1,13 @@
+{
+  "name": "yks-kamp-sync",
+  "version": "1.0.0",
+  "description": "YKS Kamp senkron sunucusu (6 haneli kod, apikeysiz)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

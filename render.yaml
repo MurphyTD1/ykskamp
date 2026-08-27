@@ -1,0 +1,13 @@
+# Render.com ücretsiz deploy için
+# Dashboard -> New Web Service -> bu klasörü (server/) bağla.
+# Build Command: (boş bırak, nixpacks otomatik)
+# Start Command: node index.js
+# Bu dosya otomatik algılanır.
+
+services:
+  - type: web
+    name: yks-kamp-sync
+    runtime: node
+    plan: free
+    healthCheckPath: /api/sync/000000
+    startCommand: node index.js
